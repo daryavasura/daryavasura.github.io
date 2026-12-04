@@ -109,7 +109,7 @@ nav a.link:hover { color: var(--ink); background: var(--tint); }
 .note { margin-top: 24px; font-size: 16px; color: var(--muted); }
 
 /* Teardown demo */
-.demo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 6vw, 72px); align-items: center; margin-top: 40px; }
+.demo { display: grid; grid-template-columns: 1fr; max-width: 720px; margin-top: 40px; }
 .steps { display: grid; gap: 18px; padding: 0; margin: 0; list-style: none; counter-reset: s; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 16px; align-items: start; }
 .steps li::before { content: counter(s); width: 40px; height: 40px; border-radius: 50%; background: var(--tint); color: var(--tint-ink); font-family: var(--font-display); font-weight: 600; display: grid; place-items: center; }
@@ -251,8 +251,8 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <div class="wrap hero-grid">
       <div>
         <h1 data-i18n="h1" style="margin-top:0">Building the marketing system for indie B2C apps</h1>
-        <p class="sub" data-i18n="sub">I take apart your onboarding, paywall and numbers, decide what to change, and stay through the launch.</p>
-        <p class="who" data-i18n="who">For solo founders and small teams building consumer products.</p>
+        <p class="sub" data-i18n="sub">I compare your onboarding and paywall with competitors, build a growth channel strategy, and set up a system your team then runs itself.</p>
+        <p class="who" data-i18n="who">For solo founders and small teams building consumer subscription apps.</p>
         <div class="actions">
           <a class="btn primary" href="https://www.linkedin.com/in/darya-vasiura-478671194/" target="_blank" rel="noopener" data-i18n="cta1">Send me your product</a>
           <a class="btn ghost" href="#how" data-scroll="how" data-i18n="cta2">See how it works</a>
@@ -274,20 +274,20 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       <h3 class="grp" data-i18n="g1">Analysis</h3>
       <div class="grid3">
         <div class="item"><h3 data-i18n="i1h">Competitors</h3><p data-i18n="i1p">5 to 10 products in your category, side by side: what they ask, show and charge.</p></div>
-        <div class="item"><h3 data-i18n="i2h">Onboarding</h3><p data-i18n="i2p">Every screen from first open to first value, and where people drop.</p></div>
+        <div class="item"><h3 data-i18n="i2h">Onboarding</h3><p data-i18n="i2p">Every screen from first open to first value, and where people are likely to drop.</p></div>
         <div class="item"><h3 data-i18n="i3h">Paywall</h3><p data-i18n="i3p">What it says, when it appears, and whether the price is clear.</p></div>
-        <div class="item"><h3 data-i18n="i4h">Core product</h3><p data-i18n="i4p">The one thing people come back for, and whether the product makes it easy.</p></div>
-        <div class="item"><h3 data-i18n="i5h">Unit economics</h3><p data-i18n="i5p">What a user costs and earns: category benchmarks first, your real numbers later.</p></div>
-        <div class="item"><h3 data-i18n="i6h">After launch</h3><p data-i18n="i6p">Which channels to try at your stage, and what to measure next.</p></div>
+        <div class="item"><h3 data-i18n="i4h">Audience and channels</h3><p data-i18n="i4p">Where your audience is, which channels bring people to the store, and which are found through search and AI.</p></div>
+        <div class="item"><h3 data-i18n="i5h">Hypotheses and test calendar</h3><p data-i18n="i5p">What to test first, how to measure it, and in what order.</p></div>
+        <div class="item"><h3 data-i18n="i6h">Metrics and unit economics</h3><p data-i18n="i6p">What to watch every week, so decisions rest on numbers. If you need it, I build your unit economics on benchmarks of your category even without historical data, and you replace them with real numbers as they appear.</p></div>
       </div>
-      <h3 class="grp" data-i18n="g2">Launch work</h3>
+      <h3 class="grp" data-i18n="g2">Setup and running</h3>
       <div class="grid3">
-        <div class="item"><h3 data-i18n="i7h">Content for your product</h3><p data-i18n="i7p">Posts, creatives and store visuals in your voice.</p></div>
-        <div class="item"><h3 data-i18n="i8h">Localization</h3><p data-i18n="i8p">Your product and content adapted to the languages you need.</p></div>
-        <div class="item"><h3 data-i18n="i9h">Publishing</h3><p data-i18n="i9p">Posting, scheduling and store listing updates.</p></div>
-        <div class="item"><h3 data-i18n="i10h">Ad campaigns</h3><p data-i18n="i10p">Setting up and running paid campaigns, with a clear test budget.</p></div>
-        <div class="item"><h3 data-i18n="i11h">Results analysis</h3><p data-i18n="i11p">What worked, what did not, and why, from your real numbers.</p></div>
-        <div class="item"><h3 data-i18n="i12h">Growth forecasts</h3><p data-i18n="i12p">New forecasts from the results: how to grow the product, get found online and acquire users more efficiently.</p></div>
+        <div class="item"><h3 data-i18n="i7h">Content system</h3><p data-i18n="i7p">A system that automates the whole routine: content production in your voice, localization into the languages you need, and automatic posting.</p></div>
+        <div class="item"><h3 data-i18n="i8h">Handover</h3><p data-i18n="i8p">A person on your team learns to run it, and we go through several cycles together.</p></div>
+        <div class="item"><h3 data-i18n="i9h">Automatic posting</h3><p data-i18n="i9p">Posting and scheduling by the content plan, set up once and running on its own.</p></div>
+        <div class="item"><h3 data-i18n="i10h">Small boosts</h3><p data-i18n="i10p">Paid boosts for the best posts to gather data faster. Larger campaigns are your budget and your specialist.</p></div>
+        <div class="item"><h3 data-i18n="i11h">Results analysis</h3><p data-i18n="i11p">What worked, what did not, and why, from your real numbers, every week.</p></div>
+        <div class="item"><h3 data-i18n="i12h">Channel review</h3><p data-i18n="i12p">After the first weeks I review the channels, and we decide together what to keep.</p></div>
       </div>
     </div>
   </section>
@@ -296,14 +296,14 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <div class="wrap">
       <p class="label" data-i18n="why_l">Why work with me</p>
       <h2 data-i18n="why_h">Why a person, not just a prompt</h2>
-      <p class="lead" style="margin-top:18px" data-i18n="why_p">AI gives a decent generic answer. I work on your actual product and your actual numbers, talk to real users, make the call, and stay for what happens after.</p>
+      <p class="lead" style="margin-top:18px" data-i18n="why_p">AI gives a decent generic answer. I approach your product personally: I work on your actual product and your actual numbers, give a reason for every recommendation, and hand over a system your team runs itself.</p>
       <div class="vs">
         <div class="vs-head"><span data-i18n="vs_a">A prompt</span><span></span><span data-i18n="vs_b">Me</span></div>
         <div class="vs-row"><p data-i18n="vs1a">Advice for an average product</p><i aria-hidden="true">→</i><p data-i18n="vs1b">Your screens, your data, your users</p></div>
         <div class="vs-row"><p data-i18n="vs2a">A list of 30 ideas</p><i aria-hidden="true">→</i><p data-i18n="vs2b">Priorities, with a reason for each</p></div>
-        <div class="vs-row"><p data-i18n="vs3a">One answer, then silence</p><i aria-hidden="true">→</i><p data-i18n="vs3b">Launch, first numbers, next steps</p></div>
+        <div class="vs-row"><p data-i18n="vs3a">One answer, then silence</p><i aria-hidden="true">→</i><p data-i18n="vs3b">A system your team runs after the pilot</p></div>
       </div>
-      <p class="note" data-i18n="why_n">I use AI every day to research large volumes of information, compare data and run analysis. I make the decisions, and I talk them through with you.</p>
+      <p class="note" data-i18n="why_n">I use AI every day to research large volumes of information, compare data and run analysis. I prepare the decisions and talk them through with you, and the final call is yours.</p>
     </div>
   </section>
 
@@ -314,23 +314,10 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       <div class="demo">
         <ol class="steps">
           <li><div><b data-i18n="s1h">Benchmark</b><span data-i18n="s1p">I put your product next to 5 to 10 competitors.</span></div></li>
-          <li><div><b data-i18n="s2h">Research</b><span data-i18n="s2p">I research where users drop and what is unclear.</span></div></li>
-          <li><div><b data-i18n="s3h">Decide</b><span data-i18n="s3p">You get 5 to 10 changes ordered by impact, each with a reason.</span></div></li>
-          <li><div><b data-i18n="s4h">Measure</b><span data-i18n="s4p">We choose the metrics before launch, so the result is visible.</span></div></li>
+          <li><div><b data-i18n="s2h">Research</b><span data-i18n="s2p">I study competitors' funnels, benchmarks and user reviews to find what is unclear and where people may be lost.</span></div></li>
+          <li><div><b data-i18n="s3h">Recommend</b><span data-i18n="s3p">You get a list of problems and possible improvements, each with a reason, and paywall options as hypotheses to test.</span></div></li>
+          <li><div><b data-i18n="s4h">Measure</b><span data-i18n="s4p">We agree which metrics will show whether a change worked.</span></div></li>
         </ol>
-        <div class="stage">
-          <div class="tabs" role="tablist" aria-label="Work samples">
-            <button type="button" role="tab" class="tab" data-t="0" aria-selected="true" data-i18n="t1">Onboarding</button>
-            <button type="button" role="tab" class="tab" data-t="1" aria-selected="false" data-i18n="t2">Paywall</button>
-            <button type="button" role="tab" class="tab" data-t="2" aria-selected="false" data-i18n="t3">Icon</button>
-            <button type="button" role="tab" class="tab" data-t="3" aria-selected="false" data-i18n="t4">Creative brief</button>
-          </div>
-          <div class="panel" data-p="0"><img src="w1_onboarding.jpg" width="585" height="430" alt="Onboarding screens laid out as one flow with notes" loading="lazy"><p class="what" data-i18n="p1">I lay every screen out as one flow, add notes, and mark where the user is asked for something before they have seen any value.</p></div>
-          <div class="panel" data-p="1" hidden><img src="w3_paywall.jpg" width="950" height="1230" alt="Competitor paywall next to notes and an example paywall" loading="lazy"><p class="what" data-i18n="p2">I put competitors' paywalls next to notes on plans, price anchoring and trials, then sketch an example paywall.</p></div>
-          <div class="panel" data-p="2" hidden><img src="w2_icon.jpg" width="715" height="605" alt="App icon options on a home screen, one approved, one rejected" loading="lazy"><p class="what" data-i18n="p3">I compare icon options on a real home screen, in light and dark, and mark the one I recommend, with reasons.</p></div>
-          <div class="panel" data-p="3" hidden><img src="w4_brief.jpg" width="465" height="965" alt="A creative brief with audience, pain, hypothesis, hook and call to action" loading="lazy"><p class="what" data-i18n="p4">I turn the research into a brief a creator can shoot: audience, pain, hypothesis, hook, body, call to action, and why it should work.</p></div>
-          <p class="cap" data-i18n="ph_cap">Samples from real projects. Names, links, prices and people are hidden, and the text is blurred on purpose.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -370,10 +357,11 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       <div class="offers four">
         <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
         <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel strategy</h3><p data-i18n="o2p">I build the strategy from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first.</p><p class="get" data-i18n="o2g">You get a strategy, hypotheses for tests, a test calendar and a content plan.</p><span class="price" data-i18n="o2c">705 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I teach a specialist on your side to set up a content production workflow.</p><p class="get" data-i18n="o3g">You get a working system in your team and several cycles we run together.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I set up a content system in your team and teach a specialist to run it: content production in your voice, informed by competitor analysis and trends, localization of the content into the languages you need, and automatic posting.</p><p class="get" data-i18n="o3g">You get a working system that automates the whole routine, and several cycles we run together.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
         <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. A month of running the channels</h3><p data-i18n="o4p">Content on schedule, small boosts for the best posts, a weekly numbers review and a channel review.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
       </div>
       <p class="note" data-i18n="off_pk">All steps as a package: 1,590 EUR* instead of 1,775. The whole pilot takes about 60 days, with steps partly running in parallel. Pilot prices are for the first 2-3 clients, and you can take a single step. Positioning, price and monetisation model stay with you: I offer hypotheses on them in the teardown, and you make the decisions.</p>
+      <p class="note" data-i18n="off_ue">On request: if you need unit economics, I will help you build them even without historical data, on benchmarks of your category. When real numbers appear, you replace the benchmarks with them.</p>
       <p class="note" data-i18n="off_fn">* This is a pilot project, so rates will change later. The prices above apply during the pilot only.</p>
       <div class="grid3 pilot-cols">
         <div class="item"><h3 data-i18n="n_h">What I need from you</h3><ul>
@@ -422,7 +410,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   <section id="contact" style="padding-top:0">
     <div class="wrap">
       <div class="contact">
-        <h2 data-i18n="ct_h">If you are interested, write to me and we will talk about the future of your product.</h2>
+        <h2 data-i18n="ct_h">If you are interested, write to me and we will talk about which step fits your product.</h2>
         <a class="btn" href="https://www.linkedin.com/in/darya-vasiura-478671194/" target="_blank" rel="noopener" data-i18n="ct_b">Message me on LinkedIn</a>
       </div>
     </div>
@@ -441,41 +429,41 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       nav_work: "Опыт", nav_start: "Пилот", nav_about: "Обо мне",
       kicker: "Дарья Васюра, Варшава",
       h1: "Строю систему маркетинга для инди B2C-приложений",
-      sub: "Я разбираю онбординг, paywall и цифры вашего продукта, решаю, что менять, и остаюсь с вами до запуска.",
-      who: "Для соло-фаундеров и небольших команд, которые делают потребительские продукты.",
+      sub: "Сравниваю онбординг и paywall с конкурентами, собираю стратегию каналов роста и настраиваю систему, которую ваша команда дальше ведёт сама.",
+      who: "Для соло-фаундеров и небольших команд, которые делают потребительские приложения с подпиской.",
       cta1: "Отправить продукт", cta2: "Как это работает",
       proof1: "Около 20 интервью с пользователями", proof2: "13 тестировщиков на настоящем MVP", proof3: "Одна идея остановлена по данным",
       f1: "Привлечение", f2: "Онбординг", f3: "Активация", f4: "Оплата", f5: "Удержание",
       fcap: "Куда я смотрю: на каждый шаг между установкой и оплатой",
       look_l: "Чем я занимаюсь", look_h: "Что я разбираю в вашем продукте",
       i1h: "Конкуренты", i1p: "5-10 продуктов вашей категории рядом: что они спрашивают, показывают и берут за доступ.",
-      i2h: "Онбординг", i2p: "Каждый экран от первого запуска до первой пользы и места, где люди уходят.",
+      i2h: "Онбординг", i2p: "Каждый экран от первого запуска до первой пользы и места, где люди, скорее всего, уходят.",
       i3h: "Paywall", i3p: "Что в нём написано, когда он появляется и понятна ли цена.",
-      i4h: "Ядро продукта", i4p: "То, ради чего возвращаются, и помогает ли продукт это делать.",
-      i5h: "Юнит-экономика", i5p: "Сколько стоит и приносит пользователь: сначала по бенчмаркам категории, потом по вашим реальным цифрам.",
-      g1: "Анализ", g2: "Работа на запуске",
-      i11h: "Анализ результатов", i11p: "Что сработало, что нет и почему, по вашим реальным цифрам.",
-      i12h: "Прогнозы роста", i12p: "Новые прогнозы по результатам: как расти продукту, быть заметнее в интернете и привлекать пользователей эффективнее.",
-      i7h: "Контент для продукта", i7p: "Посты, креативы и визуалы для магазина в вашем голосе.",
-      i8h: "Локализация", i8p: "Продукт и контент на нужных вам языках.",
-      i9h: "Публикация", i9p: "Постинг, расписание и обновление карточки в магазине.",
-      i10h: "Рекламные кампании", i10p: "Запуск и ведение платной рекламы с понятным тестовым бюджетом.",
-      i6h: "После запуска", i6p: "Какие каналы пробовать на вашей стадии и что измерять дальше.",
+      i4h: "Аудитория и каналы", i4p: "Где ваша аудитория, какие каналы дают переходы в store и какие находят через поиск и ИИ.",
+      i5h: "Гипотезы и календарь тестов", i5p: "Что проверять в первую очередь, как измерять и в каком порядке.",
+      g1: "Анализ", g2: "Настройка и ведение",
+      i11h: "Анализ результатов", i11p: "Что сработало, что нет и почему, по вашим реальным цифрам, каждую неделю.",
+      i12h: "Пересмотр каналов", i12p: "После первых недель пересматриваю каналы, и вместе решаем, что оставить.",
+      i7h: "Система контента", i7p: "Система, которая автоматизирует всю рутину: производство контента в вашем голосе, локализация на нужные языки и автоматический постинг.",
+      i8h: "Передача", i8p: "Человек в вашей команде учится вести систему, несколько циклов проходим вместе.",
+      i9h: "Автоматический постинг", i9p: "Постинг и расписание по контент-плану, настроенные один раз и работающие сами.",
+      i10h: "Небольшие бусты", i10p: "Платное продвижение лучших постов, чтобы быстрее собрать данные. Крупные кампании это бюджет и специалист на вашей стороне.",
+      i6h: "Метрики и юнит-экономика", i6p: "Что смотреть каждую неделю, чтобы решения опирались на цифры. При необходимости помогу построить юнит-экономику даже без исторических данных, на бенчмарках вашей категории, а реальными цифрами вы замените их, когда они появятся.",
       why_l: "Почему я", why_h: "Почему человек, а не просто промпт",
-      why_p: "ИИ даёт неплохой общий ответ. Я работаю с вашим реальным продуктом и реальными цифрами, разговариваю с настоящими пользователями, принимаю решение и остаюсь на то, что будет после.",
-      why_n: "Я пользуюсь ИИ каждый день, чтобы изучать большие объёмы информации, сравнивать данные и анализировать. Решения принимаю я, и обсуждаю их с вами.",
+      why_p: "ИИ даёт неплохой общий ответ. Я подхожу к вашему продукту персонально: работаю с реальным продуктом и реальными цифрами, обосновываю каждую рекомендацию и передаю систему, которую ваша команда дальше ведёт сама.",
+      why_n: "Я пользуюсь ИИ каждый день, чтобы изучать большие объёмы информации, сравнивать данные и анализировать. Решения готовлю я и обсуждаю их с вами, последнее слово за вами.",
       vs_a: "Промпт", vs_b: "Я",
       vs1a: "Советы для среднего продукта", vs1b: "Ваши экраны, данные и пользователи",
       vs2a: "Список из 30 идей", vs2b: "Приоритеты и причина для каждого",
-      vs3a: "Один ответ и тишина", vs3b: "Запуск, первые цифры, дальнейшие шаги",
+      vs3a: "Один ответ и тишина", vs3b: "Система, которую ваша команда ведёт после пилота",
       w1h: "Ваш продукт, а не шаблон", w1p: "Я работаю с вашими экранами, данными и пользователями.",
       w2h: "Решение, а не список", w2p: "Вы получаете приоритеты и причину для каждого.",
       w3h: "Доведение до результата", w3p: "Я рядом на запуске и на первых цифрах.",
       how_l: "Процесс", how_h: "Как проходит разбор",
       s1h: "Сравнение", s1p: "Я ставлю ваш продукт рядом с 5-10 конкурентами.",
-      s2h: "Исследование", s2p: "Исследую, где пользователи уходят и что непонятно.",
-      s3h: "Решение", s3p: "Вы получаете 5-10 изменений по важности, у каждого своя причина.",
-      s4h: "Измерение", s4p: "Метрики выбираем до запуска, чтобы результат был виден.",
+      s2h: "Исследование", s2p: "Изучаю воронки конкурентов, бенчмарки и отзывы пользователей, чтобы найти, что непонятно и где можно терять людей.",
+      s3h: "Рекомендации", s3p: "Вы получаете список проблем и возможных улучшений с причиной для каждого и варианты пейвола как гипотезы для проверки.",
+      s4h: "Измерение", s4p: "Договариваемся, по каким метрикам будет видно, сработало ли изменение.",
       t1: "Онбординг", t2: "Пейволл", t3: "Иконка", t4: "Креативный бриф",
       p1: "Я раскладываю все экраны в один поток, добавляю пометки и отмечаю, где от пользователя просят что-то раньше, чем он увидел пользу.",
       p2: "Я ставлю пейволлы конкурентов рядом с заметками о тарифах, якорении цены и триале и набрасываю пример пейволла.",
@@ -516,14 +504,15 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       o2g: "Вы получаете стратегию, гипотезы для тестов, календарь тестов и план контента.",
       o2c: "705 EUR*",
       o3w: "1-2 недели", o3h: "3. Настройка системы",
-      o3p: "Учу специалиста на вашей стороне строить схему производства контента.",
-      o3g: "Вы получаете рабочую систему на вашей стороне и несколько совместных циклов.",
+      o3p: "Настраиваю в вашей команде систему контента и учу специалиста её вести: производство контента в вашем голосе с учётом конкурентного анализа и трендов, локализация контента на нужные языки и автоматический постинг.",
+      o3g: "Вы получаете рабочую систему, которая автоматизирует всю рутину, и несколько совместных циклов.",
       o3c: "190 EUR*",
       o4w: "1 месяц", o4h: "4. Месяц ведения",
       o4p: "Контент по плану, небольшие бусты лучших постов, еженедельный разбор цифр, пересмотр каналов.",
       o4g: "Вы получаете данные и решения по каналам. Дальше вы ведёте сами, ко мне можно обращаться за консультацией.",
       o4c: "490 EUR*",
       off_pk: "Все шаги пакетом: 1 590 EUR* вместо 1 775. Весь пилот занимает около 60 дней, шаги частично идут параллельно. Цена пилота действует для первых 2-3 клиентов, можно взять один шаг. Позиционирование, цена и модель монетизации остаются за вами: по ним я даю гипотезы в разборе воронки, но решения принимаете вы.",
+      off_ue: "При необходимости: если вам нужна юнит-экономика, помогу построить её даже без исторических данных, на бенчмарках вашей категории. Когда появятся реальные цифры, вы замените бенчмарки ими.",
       off_fn: "* Это пилотный проект, поэтому тарифы будут меняться. Цены выше действуют только на время пилота.",
       n_h: "Что нужно от вас",
       n1: "Доступ к приложению и аналитике.",
@@ -548,7 +537,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       ab_p4: "Я люблю настраивать рабочие процессы. Делаю процессы чистыми и прозрачными, веду открытую коммуникацию с клиентом и всегда на синхроне, чтобы достичь лучших результатов.",
       ab_p5: "Сейчас, в ноябре 2026, я прохожу менторскую программу BDI совместно с Imaguru Startup Hub. Мой ментор: Андрей Томин.",
       ab_p3: "Рабочие языки: английский и русский.",
-      ct_h: "Если вам интересно, напишите мне, и мы поговорим о будущем вашего продукта.",
+      ct_h: "Если вам интересно, напишите мне, и мы обсудим, какой шаг подходит вашему продукту.",
       ct_p: "Напишите мне в LinkedIn: ссылку на приложение, что вас в нём беспокоит и ваши цифры, если они есть. Я отвечу, с чего бы я начала.",
       ct_b: "Написать мне в LinkedIn", ct_c: "Скопировать ссылку",
       foot: "Варшава, Польша"
