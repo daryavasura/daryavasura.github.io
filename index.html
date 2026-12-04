@@ -192,8 +192,8 @@ nav a.link:hover { color: var(--ink); background: var(--tint); }
 .item .tail { margin-top: 12px; color: var(--ink); }
 
 /* About + contact */
-.about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
-.portrait { display: block; width: 100%; height: auto; border-radius: var(--r-lg); border: 1px solid var(--edge); }
+.about { display: flow-root; }
+.portrait { float: left; width: min(42%, 380px); height: auto; margin: 4px clamp(20px, 4vw, 48px) 14px 0; border-radius: var(--r-lg); border: 1px solid var(--edge); }
 .about-text { margin-top: 20px; }
 .about p + p { margin-top: 14px; }
 .about .muted { color: var(--muted); }
@@ -213,15 +213,12 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 }
 @media (max-width: 600px) {
   .brand { font-size: 0.88rem; }
-  .about { gap: 18px; }
+  .portrait { width: 40%; margin-right: 16px; }
   .about h2 { font-size: 1.5rem; }
   .about-text { font-size: 15px; margin-top: 12px; }
   body { font-size: 16px; }
   .grid3, .grid3.four, .offers, .offers.four { grid-template-columns: 1fr; }
   .rows div { grid-template-columns: 1fr; gap: 2px; }
-}
-@media (max-width: 420px) {
-  .about { grid-template-columns: 1fr 1fr; align-items: start; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -235,7 +232,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   <div class="wrap bar">
     <a class="brand" href="#" data-scroll="top" data-i18n="brand">Marketing systems for indie B2C apps</a>
     <nav aria-label="Sections">
-      <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">Pilot</a>
+      <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">How it works</a>
       <a class="link" href="#about" data-scroll="about" data-i18n="nav_about">About</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" id="lang-en" aria-pressed="true">EN</button>
@@ -255,7 +252,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
         <p class="who" data-i18n="who">For solo founders and small teams building consumer subscription apps.</p>
         <div class="actions">
           <a class="btn primary" href="https://www.linkedin.com/in/darya-vasiura-478671194/" target="_blank" rel="noopener" data-i18n="cta1">Send me your product</a>
-          <a class="btn ghost" href="#how" data-scroll="how" data-i18n="cta2">See how it works</a>
+          <a class="btn ghost" href="#start" data-scroll="start" data-i18n="cta2">See how it works</a>
         </div>
       </div>
       <div class="funnel" aria-label="Funnel">
@@ -269,8 +266,8 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 
   <section id="start">
     <div class="wrap">
-      <p class="label" data-i18n="off_l">Pilot</p>
-      <h2 data-i18n="off_h">Pilot: a marketing system for your app</h2>
+      <p class="label" data-i18n="off_l">How it works</p>
+      <h2 data-i18n="off_h">A marketing system for your app</h2>
       <p class="lead" style="margin-top:14px" data-i18n="off_p">I build a system that you then run yourself: funnel teardown, growth channel plan, a weekly review of the numbers. This is a pilot: I am testing the system on the first apps, so prices are below market.</p>
       <div class="offers four">
         <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
@@ -349,35 +346,17 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     </div>
   </section>
 
-  <section id="how">
-    <div class="wrap">
-      <p class="label" data-i18n="how_l">Process</p>
-      <h2 data-i18n="how_h">How a teardown works</h2>
-      <div class="demo">
-        <ol class="steps">
-          <li><div><b data-i18n="s1h">Benchmark</b><span data-i18n="s1p">I put your product next to 5 to 10 competitors.</span></div></li>
-          <li><div><b data-i18n="s2h">Research</b><span data-i18n="s2p">I study competitors' funnels, benchmarks and user reviews to find what is unclear and where people may be lost.</span></div></li>
-          <li><div><b data-i18n="s3h">Recommend</b><span data-i18n="s3p">You get a list of problems and possible improvements, each with a reason, and paywall options as hypotheses to test.</span></div></li>
-          <li><div><b data-i18n="s4h">Measure</b><span data-i18n="s4p">We agree which metrics will show whether a change worked.</span></div></li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
   <section id="about">
     <div class="wrap about">
       <img class="portrait" src="photo.jpg" width="1000" height="946" alt="Darya in the mountains" loading="lazy">
       <div>
         <h2 data-i18n="ab_h">Hi, I'm Darya</h2>
         <div class="about-text">
-        <p data-i18n="ab_p1">I live in Warsaw. I spent 8+ years on the agency side, running projects from brief to delivery for international brands, then moved in-house to marketing.</p>
-        <p data-i18n="ab_p6">Among my clients on the agency side were IKEA, JTI, Playtika and the International Swimming League: creative production and day-to-day work with the client.</p>
-        <p data-i18n="ab_p7">After that I moved in-house, to a network of beauty studios in 5 EU countries. I built the website with a developer, coordinated paid campaigns on Google Ads, Meta and TikTok (the budget grew to about $17,000 a month), set up lead tracking together with sales, and launched the brand on a marketplace in 3 countries.</p>
-        <p data-i18n="ab_p8">I co-founded the Explorio app in the Imaguru Startup Hub accelerator, leading marketing and product strategy and taking it from idea to MVP. We stopped the project when the data showed that demand was too small to make it viable.</p>
-        <p data-i18n="ab_p9">Now I am building the marketing for the Amly app: competitor analysis of onboarding and paywall, an organic acquisition strategy, and a content production system on AI agents. I will publish the numbers once the updated version is live.</p>
+        <p data-i18n="ab_p1">I live in Warsaw. I spent 8+ years on the agency side, running projects from brief to delivery for international brands.</p>
+        <p data-i18n="ab_p7">After that I worked in-house as a marketing specialist at a network of beauty studios in 5 EU countries. I built the website, ran paid campaigns and set up lead tracking together with sales.</p>
+        <p data-i18n="ab_p8">I co-founded the Explorio app and took it from idea to MVP. We stopped it when the data showed that demand was too small.</p>
         <p data-i18n="ab_p2">I like numbers and plain words, and I will tell you when something is not working.</p>
         <p data-i18n="ab_p4">I like setting up workflows. I keep processes clean and transparent, communicate openly with clients, and stay in sync to get the best results.</p>
-        <p data-i18n="ab_p5">Currently, in November 2026, I am in the BDI mentorship program together with Imaguru Startup Hub. My mentor is Andrew Tomin.</p>
         <p class="muted" data-i18n="ab_p3">I work in English and Russian.</p>
         </div>
       </div>
@@ -404,13 +383,11 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     en: {},
     ru: {
       brand: "Маркетинговые системы для инди B2C-приложений",
-      nav_start: "Пилот", nav_about: "Обо мне",
-      kicker: "Дарья Васюра, Варшава",
+      nav_start: "Как это работает", nav_about: "Обо мне",
       h1: "Строю систему маркетинга для инди B2C-приложений",
       sub: "Сравниваю ваш онбординг и пейвол с конкурентами, собираю план каналов роста и настраиваю систему, которую ваша команда дальше ведёт сама.",
       who: "Для соло-основателей и небольших команд, которые делают B2C-приложения с подпиской.",
       cta1: "Показать продукт", cta2: "Как это работает",
-      proof1: "Около 20 интервью с пользователями", proof2: "13 тестировщиков на настоящем MVP", proof3: "Одна идея остановлена по данным",
       f1: "Привлечение", f2: "Онбординг", f3: "Активация", f4: "Оплата", f5: "Удержание",
       fcap: "Что я смотрю: каждый шаг от установки до оплаты",
       look_l: "Чем я занимаюсь", look_h: "Что я разбираю в вашем продукте",
@@ -434,43 +411,8 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       vs1a: "Советы для усреднённого продукта", vs1b: "Ваши экраны, данные и пользователи",
       vs2a: "Список из 30 идей", vs2b: "Приоритеты и причина для каждого",
       vs3a: "Один ответ и тишина", vs3b: "Система, которую ваша команда ведёт после пилота",
-      w1h: "Ваш продукт, а не шаблон", w1p: "Я работаю с вашими экранами, данными и пользователями.",
-      w2h: "Решение, а не список", w2p: "Вы получаете приоритеты и причину для каждого.",
-      w3h: "Доведение до результата", w3p: "Я рядом на запуске и на первых цифрах.",
-      how_l: "Процесс", how_h: "Как проходит разбор",
-      s1h: "Сравнение", s1p: "Сравниваю ваш продукт с 5-10 конкурентами.",
-      s2h: "Исследование", s2p: "Изучаю воронки конкурентов, бенчмарки и отзывы пользователей, чтобы найти, где человеку непонятно и где его можно потерять.",
-      s3h: "Рекомендации", s3p: "Вы получаете список проблем и возможных улучшений, у каждого пункта своя причина, а также варианты пейвола как гипотезы для проверки.",
-      s4h: "Измерение", s4p: "Договариваемся, по каким метрикам будет видно, сработало ли изменение.",
-      t1: "Онбординг", t2: "Пейволл", t3: "Иконка", t4: "Креативный бриф",
-      p1: "Я раскладываю все экраны в один поток, добавляю пометки и отмечаю, где от пользователя просят что-то раньше, чем он увидел пользу.",
-      p2: "Я ставлю пейволлы конкурентов рядом с заметками о тарифах, якорении цены и триале и набрасываю пример пейволла.",
-      p3: "Я сравниваю варианты иконки на настоящем домашнем экране, в светлой и тёмной теме, и отмечаю рекомендуемый вариант с причинами.",
-      p4: "Я превращаю исследование в бриф, который креатор может снимать: аудитория, боль, гипотеза, хук, тело, призыв и почему это должно сработать.",
-      ph_cap: "Примеры из реальных проектов. Названия, ссылки, цены и люди скрыты, а текст размыт специально.",
       ph_tag: "Заглушка",
-      e1h: "8+ лет в агентствах", e1p: "IKEA, JTI, Playtika, International Swimming League и другие: проекты от брифа до сдачи, креативное производство, ведение клиентов.",
-      e2h: "Маркетинг внутри компании, студии красоты в 5 странах ЕС", e2p: "Сайт вместе с разработчиком, платные кампании в Google Ads, Meta и TikTok (бюджет вырос примерно до $17 000 в месяц), учёт лидов вместе с отделом продаж, запуск на маркетплейсе в 3 странах.",
-      e3h: "Приложение Explorio, сооснователь", e3p: "Карта на данных, которые проверяют люди. Сооснователь в акселераторе Imaguru Startup Hub: отвечала за маркетинг и продуктовую стратегию и довела приложение от идеи до MVP. Проект мы остановили, когда данные показали, что спроса слишком мало для жизнеспособного продукта.",
-      e5h: "Как я работаю", e5p: "Открытая коммуникация с клиентом, всегда на связи. Выстраиваю процессы с нуля и задаю для проекта понятные рельсы, могу собрать команду, и дальше проект идёт по этим рельсам.",
-      e4h: "Приложение Amly, маркетинговая стратегия", e4p: "Разобрала онбординг, пейвол и ядро продукта у конкурентов; выводы легли в основу визуальной и технической переработки онбординга и пейвола. Выстроила стратегию органического привлечения и спроектировала систему производства контента на ИИ-агентах и сервисах: посты для соцсетей и креативы. Цифры опубликую, когда выйдет обновлённая версия.",
-      work_l: "Опыт", work_h: "Опыт коротко",
-      work_p: "Кейсы с цифрами появятся здесь, когда будут результаты.",
-      c1h: "Приложение Explorio", c1m: "Акселератор Imaguru Startup Hub, 2026. Нетехнический сооснователь: стратегия, продукт, маркетинг и исследование клиентов. Разработка на сооснователе.",
-      l_hyp: "Гипотеза", l_test: "Проверка", l_res: "Результат", l_before: "Исходная точка", l_work: "Что сделала",
-      c1a: "Людям нужны точные локальные данные, которые не даёт Google Maps. Они будут сами проверять места, чтобы карта была полезна им и другим.",
-      c1b: "Около 20 интервью с клиентами, анализ конкурентов, юнит-экономика, прогнозы монетизации и MVP, который проверили 13 пользователей. Цель была не только в количестве проверяющих, а в том, чтобы они возвращались: зелёный статус «свежей проверки» устаревал через месяц, и людям нужно было приходить снова.",
-      c1c: "Мы выяснили, что людям нравится пользоваться проверенными данными, это вызывает у них интерес и энтузиазм, но сами проверять места они не готовы. Поэтому данные не оставались свежими, и способа это изменить мы не нашли. Мы остановили проект.",
-      c2h: "Приложение с подпиской, название скрыто", c2m: "Пилотный проект. Маркетинговая стратегия и обратная связь по продукту.",
-      c2a: "Понятный онбординг и прозрачный paywall превратят больше новых пользователей в платящих.",
-      c2b: "Сравнила онбординг, paywall и ядро продукта конкурентов и дала основателю обратную связь по приложению.",
-      c2c: "Пока неизвестно. Измерим после запуска обновлённой версии, цифры появятся здесь.",
-      c3h: "Love Epil, студии красоты в 5 странах ЕС", c3m: "Маркетолог в компании, 2024-2025. Я работала со специалистами по рекламе и креаторами, сама рекламу не закупала.",
-      c3a: "Платный трафик шёл на слабые лендинги, а лиды редко становились клиентами.",
-      c3b: "Собрала многостраничный сайт бренда вместе с разработчиком за 6 месяцев, с CRM-интеграциями и описаниями продуктов. Координировала специалистов, которые вели платные кампании в Google Ads, Meta и TikTok: месячный бюджет вырос примерно с $12 000-13 000 до около $17 000 по мере открытия новых студий и распределялся по студиям, каналам и кампаниям. Настроила разметку лидов вместе с отделом продаж, чтобы видеть, какие кампании приводят к записям, и корректировать аудитории. Вывела бренд на маркетплейс в 3 странах, 6 студий, от выбора платформы до контента и аккаунтов. Координировала видеографов, дизайнеров и локализацию по студиям, готовила отчёты и стратегии и начала SEO.",
-      c3c: "Я ушла после настройки, и цифр, за которые могу ручаться, у меня нет, поэтому я их не называю.",
-      agency: "До этого 8+ лет в агентствах: IKEA, JTI, Playtika, International Swimming League и другие.",
-      off_l: "Пилот", off_h: "Пилот: маркетинг-система для вашего приложения",
+      off_l: "Как это работает", off_h: "Маркетинг-система для вашего приложения",
       off_p: "Я строю систему, на которой вы дальше сами ведёте продукт: разбор воронки, план каналов роста, еженедельные цифры. Сейчас это пилот: я обкатываю систему на первых приложениях, поэтому цены ниже рыночных.",
       o1w: "Около 1 недели", o1h: "1. Разбор воронки",
       o1p: "Сравниваю онбординг и пейвол с конкурентами, бенчмарками и отзывами пользователей.",
@@ -509,17 +451,13 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       nx_h: "Следующий шаг",
       nx_p: "Если интересно, созвонимся минут на 20-30: посмотрю приложение и скажу, какой шаг вам нужен. Если вы ищете от такого специалиста что-то другое, напишите, какие услуги вам нужны. Это пилотный проект, я только его запускаю, и мне интересно понять, что соло-основатели и небольшие инди-команды ищут на старте, чтобы построить маркетинговую систему: основу для дальнейшего продвижения и роста продукта.",
       ab_l: "Обо мне", ab_h: "Привет, я Дарья",
-      ab_p1: "Я живу в Варшаве. Больше 8 лет работала в агентствах: вела проекты от брифа до сдачи для международных брендов, потом перешла в маркетинг внутри компании.",
-      ab_p6: "Среди моих клиентов в агентствах были IKEA, JTI, Playtika и International Swimming League: креативное производство и ежедневная работа с клиентом.",
-      ab_p7: "Потом я перешла в маркетинг внутри компании, в сеть студий красоты в 5 странах ЕС. Сделала сайт вместе с разработчиком, координировала платные кампании в Google Ads, Meta и TikTok (бюджет вырос примерно до $17 000 в месяц), настроила учёт лидов вместе с отделом продаж и запустила бренд на маркетплейсе в 3 странах.",
-      ab_p8: "Я была сооснователем приложения Explorio в акселераторе Imaguru Startup Hub: отвечала за маркетинг и продуктовую стратегию и довела приложение от идеи до MVP. Проект мы остановили, когда данные показали, что спроса слишком мало для жизнеспособного продукта.",
-      ab_p9: "Сейчас занимаюсь маркетингом приложения Amly: разобрала онбординг и пейвол конкурентов, выстроила стратегию органического привлечения и спроектировала систему производства контента на ИИ-агентах. Цифры опубликую, когда выйдет обновлённая версия.",
+      ab_p1: "Я живу в Варшаве. Больше 8 лет работала в агентствах: вела проекты от брифа до сдачи для международных брендов.",
+      ab_p7: "Потом я работала маркетологом внутри компании, в сети студий красоты в 5 странах ЕС. Сделала сайт, вела платные кампании и настроила учёт лидов вместе с отделом продаж.",
+      ab_p8: "Я была сооснователем приложения Explorio и довела его от идеи до MVP. Мы остановили проект, когда данные показали, что спроса слишком мало.",
       ab_p2: "Я люблю цифры и простые слова, и скажу прямо, если что-то не работает.",
       ab_p4: "Люблю настраивать рабочие процессы. Делаю их чистыми и прозрачными, открыто общаюсь с клиентом и всегда на связи, чтобы получить лучший результат.",
-      ab_p5: "Сейчас, в ноябре 2026, я участвую в менторской программе BDI вместе с Imaguru Startup Hub. Мой ментор: Андрей Томин.",
       ab_p3: "Рабочие языки: английский и русский.",
       ct_h: "Если вам интересно, напишите мне, и обсудим, какой шаг подойдёт вашему продукту.",
-      ct_p: "Напишите мне в LinkedIn: ссылку на приложение, что вас в нём беспокоит и ваши цифры, если они есть. Я отвечу, с чего бы я начала.",
       ct_b: "Написать мне в LinkedIn", ct_c: "Скопировать ссылку",
       foot: "Варшава, Польша"
     }
