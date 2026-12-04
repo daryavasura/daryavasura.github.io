@@ -8,13 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Onest:wght@400;500;600&display=swap">
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
 <style>
 /* Layout concept: one calm left-aligned column system, soft rounded surfaces, a funnel graphic as the single visual idea. No handwriting, no noise. */
 /* Warm sand and lagoon palette */
 :root{--bg:#EFDFC3; --surface:#FFF8EA; --ink:#1A1710; --muted:#4E4A3C; --line:#CBB88E; --accent:#087F86; --accent-ink:#FFFFFF; --tint:#C7E6DE; --tint-ink:#065359; --header:rgba(239,223,195,0.9); --edge:#5AA7C7;}
-@media (prefers-color-scheme: dark){
- :root:not([data-theme="light"]){--bg:#18140D; --surface:#231D13; --ink:#F5EBD8; --muted:#BBAF96; --line:#3E3624; --accent:#62D0CF; --accent-ink:#052626; --tint:#17383A; --tint-ink:#AEEAE6; --header:rgba(24,20,13,0.9); --edge:#4B8FAE; color-scheme:dark;}
-}
 :root[data-theme="dark"]{--bg:#18140D; --surface:#231D13; --ink:#F5EBD8; --muted:#BBAF96; --line:#3E3624; --accent:#62D0CF; --accent-ink:#052626; --tint:#17383A; --tint-ink:#AEEAE6; --header:rgba(24,20,13,0.9); --edge:#4B8FAE; color-scheme:dark;}
 :root {
   --font-display: "Geologica", "Onest", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -53,6 +51,7 @@ header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; back
 nav { display: flex; align-items: center; gap: 4px; }
 nav a.link { text-decoration: none; color: var(--muted); font-size: 15px; font-weight: 500; padding: 8px 12px; border-radius: 999px; }
 nav a.link:hover { color: var(--ink); background: var(--tint); }
+.theme { font: inherit; font-size: 16px; line-height: 1; border: 1px solid var(--edge); background: var(--surface); color: var(--ink); width: 34px; height: 34px; border-radius: 999px; cursor: pointer; margin-left: 8px; display: inline-flex; align-items: center; justify-content: center; }
 .lang { display: inline-flex; padding: 3px; border: 1px solid var(--edge); border-radius: 999px; background: var(--surface); margin-left: 8px; }
 .lang button { font: inherit; font-size: 13px; font-weight: 600; border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 999px; cursor: pointer; }
 .lang button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
@@ -242,6 +241,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
         <button type="button" id="lang-en" aria-pressed="true">EN</button>
         <button type="button" id="lang-ru" aria-pressed="false">RU</button>
       </div>
+      <button type="button" class="theme" id="theme-btn" aria-label="Switch to dark mode"></button>
     </nav>
   </div>
 </header>
@@ -571,6 +571,24 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     var h = (location.hash || "").replace("#", "");
     if (h === "ru" || h === "en") apply(h);
   });
+
+  var themeBtn = document.getElementById("theme-btn");
+  function themeUI() {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    themeBtn.textContent = dark ? "\u2600" : "\u263E";
+    themeBtn.setAttribute("aria-label", lang === "ru"
+      ? (dark ? "Включить светлую тему" : "Включить тёмную тему")
+      : (dark ? "Switch to light mode" : "Switch to dark mode"));
+  }
+  themeBtn.addEventListener("click", function () {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (dark) document.documentElement.removeAttribute("data-theme");
+    else document.documentElement.setAttribute("data-theme", "dark");
+    try { localStorage.setItem("theme", dark ? "light" : "dark"); } catch (e) {}
+    themeUI();
+  });
+  var _apply = apply;
+  apply = function (l) { _apply(l); themeUI(); };
   apply(initial());
 
   document.querySelectorAll("[data-scroll]").forEach(function (a) {
