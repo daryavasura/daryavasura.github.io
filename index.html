@@ -184,6 +184,13 @@ nav a.link:hover { color: var(--ink); background: var(--tint); }
 .offer .when { display: inline-block; justify-self: start; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: var(--tint); color: var(--tint-ink); }
 .offer h3 { font-size: 1.3rem; }
 .offer p { color: var(--muted); font-size: 16px; }
+.offers.four { grid-template-columns: repeat(4, 1fr); }
+.offer p.get { color: var(--ink); }
+.offer .price { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; color: var(--ink); }
+.pilot-cols { margin-top: 24px; }
+.item ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); font-size: 16px; }
+.item li + li { margin-top: 8px; }
+.item .tail { margin-top: 12px; color: var(--ink); }
 
 /* About + contact */
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
@@ -202,7 +209,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 900px) {
   .hero-grid, .split, .demo, .case { grid-template-columns: 1fr; }
-  .grid3, .grid3.four, .offers { grid-template-columns: 1fr 1fr; }
+  .grid3, .grid3.four, .offers, .offers.four { grid-template-columns: 1fr 1fr; }
   nav a.link { display: none; }
 }
 @media (max-width: 600px) {
@@ -210,7 +217,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   .about h2 { font-size: 1.5rem; }
   .about-text { font-size: 15px; margin-top: 12px; }
   body { font-size: 16px; }
-  .grid3, .grid3.four, .offers { grid-template-columns: 1fr; }
+  .grid3, .grid3.four, .offers, .offers.four { grid-template-columns: 1fr; }
   .rows div { grid-template-columns: 1fr; gap: 2px; }
 }
 @media (max-width: 420px) {
@@ -229,7 +236,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <a class="brand" href="#" data-scroll="top">Darya Vasiura</a>
     <nav aria-label="Sections">
       <a class="link" href="#work" data-scroll="work" data-i18n="nav_work">Experience</a>
-      <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">Ways to start</a>
+      <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">Pilot</a>
       <a class="link" href="#about" data-scroll="about" data-i18n="nav_about">About</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" id="lang-en" aria-pressed="true">EN</button>
@@ -357,14 +364,42 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 
   <section id="start">
     <div class="wrap">
-      <p class="label" data-i18n="off_l">Ways to start</p>
-      <h2 data-i18n="off_h">Three ways to start</h2>
-      <p class="lead" style="margin-top:14px" data-i18n="off_p">Fixed price, agreed before we begin.</p>
-      <div class="offers">
-        <div class="offer"><span class="when" data-i18n="o1w">About a week</span><h3 data-i18n="o1h">Onboarding and paywall teardown</h3><p data-i18n="o1p">A written report with 5 to 10 prioritised changes, hypotheses to test, the metrics to watch, and a 30 to 45 minute walkthrough.</p></div>
-        <div class="offer"><span class="when" data-i18n="o2w">Two weeks</span><h3 data-i18n="o2h">Launch plan without an ad budget</h3><p data-i18n="o2p">Channels for your stage, an organic plan, unit economics from benchmarks, a content calendar and metrics. Monthly follow-through if you want it.</p></div>
-        <div class="offer"><span class="when" data-i18n="o3w">Ongoing</span><h3 data-i18n="o3h">Content system</h3><p data-i18n="o3p">A pipeline of agents and services that prepares posts and creatives in your voice. You choose who publishes: you, or I do.</p></div>
+      <p class="label" data-i18n="off_l">Pilot</p>
+      <h2 data-i18n="off_h">Pilot: a marketing system for your app</h2>
+      <p class="lead" style="margin-top:14px" data-i18n="off_p">I build a system that you then run yourself: funnel teardown, growth channel strategy, weekly numbers. This is a pilot: I am testing the system on the first apps, so prices are below market.</p>
+      <div class="offers four">
+        <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel strategy</h3><p data-i18n="o2p">I build the strategy from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first.</p><p class="get" data-i18n="o2g">You get a strategy, hypotheses for tests, a test calendar and a content plan.</p><span class="price" data-i18n="o2c">705 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I teach a specialist on your side to build a content production scheme.</p><p class="get" data-i18n="o3g">You get a working system on your side and several joint cycles.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. A month of running it</h3><p data-i18n="o4p">Content by plan, small boosts of the best posts, a weekly review of the numbers, a review of channels.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
       </div>
+      <p class="note" data-i18n="off_pk">All steps as a package: 1,590 EUR* instead of 1,775. The whole pilot takes about 60 days, with steps partly running in parallel. Pilot prices are for the first 2-3 clients, and you can take a single step. Positioning, price and monetisation model stay with you: I give hypotheses on them in the teardown, and you make the decisions.</p>
+      <p class="note" data-i18n="off_fn">* This is a pilot project, so rates will change later. The prices above apply during the pilot only.</p>
+      <div class="grid3 pilot-cols">
+        <div class="item"><h3 data-i18n="n_h">What I need from you</h3><ul>
+          <li data-i18n="n1">Access to the app and analytics.</li>
+          <li data-i18n="n2">A responsible person on your team to whom I hand over the system, so you can go on with it yourselves.</li>
+          <li data-i18n="n3">Answers about your audience and current metrics, first of all the first signs of demand: are there users who pay or go through a trial. If they are there, we work with them. If not yet, the pilot shows the first signals (conversion, cost of a trial, user feedback), but it does not give a final answer about product-market fit. That needs more data and time, and the decision stays with you.</li>
+          <li data-i18n="n4">A budget for my work and a small sum for boosting posts (the first 2-3 weeks of running go without ads).</li>
+          <li data-i18n="n5">Feedback after the pilot.</li>
+        </ul></div>
+        <div class="item"><h3 data-i18n="p_h">What I do not promise</h3><ul>
+          <li data-i18n="p1x">Getting into AI shortlists.</li>
+          <li data-i18n="p2x">Upvotes on Product Hunt.</li>
+          <li data-i18n="p3x">A certain number of App Store reviews.</li>
+          <li data-i18n="p4x">App downloads.</li>
+          <li data-i18n="p5x">Paid installs.</li>
+        </ul><p class="tail" data-i18n="p_t">I promise a plan that leads to this.</p></div>
+        <div class="item"><h3 data-i18n="f_h">A good fit if</h3><ul>
+          <li data-i18n="fit1">Your app already has an audience, a paywall and first trials: then we work through the steps above.</li>
+          <li data-i18n="fit2">Your app has only just launched and does not have these yet: also possible, but the strategy will be different. It becomes testing the audience and go-to-market: which way to go and whether the app works for users will show in the test results.</li>
+          <li data-i18n="fit3">You have a person on the team to whom the set-up system can be handed over.</li>
+          <li data-i18n="fit4">You have a budget for my services.</li>
+          <li data-i18n="fit5">You have a budget for more traffic, to collect data on user behaviour faster.</li>
+        </ul></div>
+      </div>
+      <h3 style="margin-top:36px" data-i18n="nx_h">Next step</h3>
+      <p class="lead" style="margin-top:10px" data-i18n="nx_p">If you are interested, let's have a 20-30 minute call: I will look at your app and tell you which step you need. If you are looking for something else from such a specialist, tell me which services you need. This is a pilot and I am only launching it, so I want to understand what solo founders and small indie teams look for at the start to build a marketing system: a base for further promotion and growth of the product.</p>
     </div>
   </section>
 
@@ -403,7 +438,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   var T = {
     en: {},
     ru: {
-      nav_work: "Опыт", nav_start: "С чего начать", nav_about: "Обо мне",
+      nav_work: "Опыт", nav_start: "Пилот", nav_about: "Обо мне",
       kicker: "Дарья Васюра, Варшава",
       h1: "Строю систему маркетинга для инди B2C-приложений",
       sub: "Я разбираю онбординг, paywall и цифры вашего продукта, решаю, что менять, и остаюсь с вами до запуска.",
@@ -470,14 +505,43 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       c3b: "Собрала многостраничный сайт бренда вместе с разработчиком за 6 месяцев, с CRM-интеграциями и описаниями продуктов. Координировала специалистов, которые вели платные кампании в Google Ads, Meta и TikTok: месячный бюджет вырос примерно с $12 000-13 000 до около $17 000 по мере открытия новых студий и распределялся по студиям, каналам и кампаниям. Настроила разметку лидов вместе с отделом продаж, чтобы видеть, какие кампании приводят к записям, и корректировать аудитории. Вывела бренд на маркетплейс в 3 странах, 6 студий, от выбора платформы до контента и аккаунтов. Координировала видеографов, дизайнеров и локализацию по студиям, готовила отчёты и стратегии и начала SEO.",
       c3c: "Я ушла после настройки, и цифр, за которые могу ручаться, у меня нет, поэтому я их не называю.",
       agency: "До этого 8+ лет в агентствах: IKEA, JTI, Playtika, International Swimming League и другие.",
-      off_l: "С чего начать", off_h: "Три способа начать",
-      off_p: "Фиксированная цена, согласованная до начала работы.",
-      o1w: "Около недели", o1h: "Разбор онбординга и paywall",
-      o1p: "Письменный отчёт с 5-10 изменениями по приоритету, гипотезами для проверки, метриками и созвоном на 30-45 минут.",
-      o2w: "Две недели", o2h: "План запуска без рекламного бюджета",
-      o2p: "Каналы под вашу стадию, план органики, юнит-экономика по бенчмаркам, контент-календарь и метрики. Ежемесячное сопровождение, если нужно.",
-      o3w: "Постоянно", o3h: "Система контента",
-      o3p: "Конвейер из агентов и сервисов, который готовит посты и креативы в вашем голосе. Публикуете вы или я, как вам удобнее.",
+      off_l: "Пилот", off_h: "Пилот: маркетинг-система для вашего приложения",
+      off_p: "Я строю систему, на которой вы дальше сами ведёте продукт: разбор воронки, стратегия каналов роста, еженедельные цифры. Это пилот: я обкатываю систему на первых приложениях, поэтому цены ниже рыночных.",
+      o1w: "Около 1 недели", o1h: "1. Разбор воронки",
+      o1p: "Сравниваю онбординг и пейвол с конкурентами, бенчмарками и отзывами пользователей.",
+      o1g: "Вы получаете отчёт со скриншотами, список проблем и потенциальных улучшений, предложения по изменениям на основе конкурентного анализа, варианты пейвола как гипотезы для проверки.",
+      o1c: "390 EUR*",
+      o2w: "2 недели", o2h: "2. Стратегия каналов роста",
+      o2p: "Собираю стратегию на находках разбора: где ваша аудитория, какие каналы дают переходы в store, какие индексируются поиском и ИИ, с чего начать и что проверять в первую очередь.",
+      o2g: "Вы получаете стратегию, гипотезы для тестов, календарь тестов и план контента.",
+      o2c: "705 EUR*",
+      o3w: "1-2 недели", o3h: "3. Настройка системы",
+      o3p: "Учу специалиста на вашей стороне строить схему производства контента.",
+      o3g: "Вы получаете рабочую систему на вашей стороне и несколько совместных циклов.",
+      o3c: "190 EUR*",
+      o4w: "1 месяц", o4h: "4. Месяц ведения",
+      o4p: "Контент по плану, небольшие бусты лучших постов, еженедельный разбор цифр, пересмотр каналов.",
+      o4g: "Вы получаете данные и решения по каналам. Дальше вы ведёте сами, ко мне можно обращаться за консультацией.",
+      o4c: "490 EUR*",
+      off_pk: "Все шаги пакетом: 1 590 EUR* вместо 1 775. Весь пилот занимает около 60 дней, шаги частично идут параллельно. Цена пилота действует для первых 2-3 клиентов, можно взять один шаг. Позиционирование, цена и модель монетизации остаются за вами: по ним я даю гипотезы в разборе воронки, но решения принимаете вы.",
+      off_fn: "* Это пилотный проект, поэтому тарифы будут меняться. Цены выше действуют только на время пилота.",
+      n_h: "Что нужно от вас",
+      n1: "Доступ к приложению и аналитике.",
+      n2: "Ответственный человек в вашей команде, которому я передам построенную систему, чтобы вы дальше шли с ней сами.",
+      n3: "Ответы про аудиторию и текущие метрики, в первую очередь первые признаки спроса: есть ли пользователи, которые платят или проходят триал. Если они уже есть, работаем с ними. Если пока нет, пилот покажет первые сигналы (конверсию, стоимость триала, отзывы пользователей), но не даст окончательного ответа о product-market fit: для этого нужно больше данных и времени, и это решение остаётся за вами.",
+      n4: "Бюджет на мою работу и небольшая сумма на бусты постов (первые 2-3 недели ведения идут без рекламы).",
+      n5: "Обратная связь по итогам пилота.",
+      p_h: "Чего я не обещаю",
+      p1x: "Попадание в подборки ИИ.", p2x: "Апвоуты на Product Hunt.", p3x: "Определённое количество отзывов в App Store.", p4x: "Скачивания приложения.", p5x: "Платные установки приложения.",
+      p_t: "Я обещаю план, который к этому приводит.",
+      f_h: "Подходит, если",
+      fit1: "У приложения уже есть своя аудитория, пейвол и первые триалы: тогда работаем по шагам выше.",
+      fit2: "Приложение только после запуска, и этого пока нет: тоже можно, но стратегия будет другая. Это тестирование аудитории и go-to-market: в какую сторону идти и работает ли приложение для пользователей, будет видно по результатам тестов.",
+      fit3: "Есть человек в команде, которому можно передать настроенную систему для дальнейшего ведения.",
+      fit4: "Есть бюджет на мои услуги.",
+      fit5: "Есть бюджет на увеличение трафика, чтобы быстрее собирать данные о поведении пользователей.",
+      nx_h: "Следующий шаг",
+      nx_p: "Если интересно, созвонимся на 20-30 минут: посмотрю приложение и скажу, какой из шагов вам нужен. Если вы ищете от такого специалиста что-то другое, напишите, какие услуги вам нужны. Это пилотный проект, я только его запускаю, и мне интересно понять, что соло-основатели и небольшие инди-команды ищут на старте, чтобы построить маркетинговую систему: базу и основу для дальнейшего продвижения и роста продукта.",
       ab_l: "Обо мне", ab_h: "Привет, я Дарья",
       ab_p1: "Я живу в Варшаве. Больше 8 лет работала в агентствах, вела проекты от брифа до сдачи для международных брендов, потом ушла в маркетинг внутри компании.",
       ab_p2: "Я люблю цифры и простые слова, и скажу прямо, если что-то не работает.",
