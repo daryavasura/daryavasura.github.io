@@ -49,7 +49,7 @@ h2 { font-size: clamp(1.8rem, 4vw, 2.7rem); }
 /* Header */
 header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--header); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
-.brand { font-family: var(--font-display); font-weight: 600; text-decoration: none; font-size: 1.02rem; }
+.brand { font-family: var(--font-display); font-weight: 600; text-decoration: none; font-size: 1.02rem; min-width: 0; line-height: 1.2; }
 nav { display: flex; align-items: center; gap: 4px; }
 nav a.link { text-decoration: none; color: var(--muted); font-size: 15px; font-weight: 500; padding: 8px 12px; border-radius: 999px; }
 nav a.link:hover { color: var(--ink); background: var(--tint); }
@@ -213,6 +213,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   nav a.link { display: none; }
 }
 @media (max-width: 600px) {
+  .brand { font-size: 0.88rem; }
   .about { gap: 18px; }
   .about h2 { font-size: 1.5rem; }
   .about-text { font-size: 15px; margin-top: 12px; }
@@ -233,11 +234,11 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#" data-scroll="top">Darya Vasiura</a>
+    <a class="brand" href="#" data-scroll="top" data-i18n="brand">Marketing systems for indie B2C apps</a>
     <nav aria-label="Sections">
-      <a class="link" href="#work" data-scroll="work" data-i18n="nav_work">Experience</a>
       <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">Pilot</a>
       <a class="link" href="#about" data-scroll="about" data-i18n="nav_about">About</a>
+      <a class="link" href="#work" data-scroll="work" data-i18n="nav_work">Experience</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" id="lang-en" aria-pressed="true">EN</button>
         <button type="button" id="lang-ru" aria-pressed="false">RU</button>
@@ -264,6 +265,48 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
           <li data-i18n="f1">Acquire</li><li data-i18n="f2">Onboard</li><li data-i18n="f3">Activate</li><li data-i18n="f4">Pay</li><li data-i18n="f5">Retain</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <p class="label" data-i18n="off_l">Pilot</p>
+      <h2 data-i18n="off_h">Pilot: a marketing system for your app</h2>
+      <p class="lead" style="margin-top:14px" data-i18n="off_p">I build a system that you then run yourself: funnel teardown, growth channel plan, a weekly review of the numbers. This is a pilot: I am testing the system on the first apps, so prices are below market.</p>
+      <div class="offers four">
+        <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel plan</h3><p data-i18n="o2p">I build the plan from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first.</p><p class="get" data-i18n="o2g">You get a channel plan, hypotheses for tests, a test calendar and a content plan.</p><span class="price" data-i18n="o2c">490 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I set up a content system in your team and teach a specialist to run it: content production in your voice, informed by competitor analysis and trends, localization of the content into the languages you need, and automatic posting.</p><p class="get" data-i18n="o3g">You get a working system that automates the whole routine, and several cycles we run together.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. A month of running the channels</h3><p data-i18n="o4p">Content on schedule, small boosts for the best posts, a weekly numbers review and a channel review.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
+      </div>
+      <p class="note" data-i18n="off_pk">All steps as a package: 1,400 EUR* instead of 1,560. The whole pilot takes about 60 days, with steps partly running in parallel. Pilot prices are for the first 2-3 clients, and you can take a single step. Positioning, price and monetisation model stay with you: I offer hypotheses on them in the teardown, and you make the decisions.</p>
+      <p class="note" data-i18n="off_ue">On request: if you need unit economics, I will help you build them even without historical data, on benchmarks of your category. When real numbers appear, you replace the benchmarks with them.</p>
+      <p class="note" data-i18n="off_fn">* This is a pilot project, so rates will change later. The prices above apply during the pilot only.</p>
+      <div class="grid3 pilot-cols">
+        <div class="item"><h3 data-i18n="n_h">What I need from you</h3><ul>
+          <li data-i18n="n1">Access to the app and analytics.</li>
+          <li data-i18n="n2">A person on your team who owns this and takes over the system from me, so you can carry on without me.</li>
+          <li data-i18n="n3">Answers about your audience and current metrics, first of all the first signs of demand: are there users who pay or start a trial. If they are there, we work with them. If not yet, the pilot shows the first signals (conversion, trial cost, user feedback), but it does not give a final answer about product-market fit. That needs more data and time, and the decision stays with you.</li>
+          <li data-i18n="n4">A budget for my work and a small sum for boosting posts (the first 2-3 weeks of running go without ads).</li>
+          <li data-i18n="n5">Feedback after the pilot.</li>
+        </ul></div>
+        <div class="item"><h3 data-i18n="p_h">What I do not promise</h3><ul>
+          <li data-i18n="p1x">Appearing in AI-generated shortlists.</li>
+          <li data-i18n="p2x">Upvotes on Product Hunt.</li>
+          <li data-i18n="p3x">A specific number of App Store reviews.</li>
+          <li data-i18n="p4x">App downloads.</li>
+          <li data-i18n="p5x">Paid installs.</li>
+        </ul><p class="tail" data-i18n="p_t">I promise a plan that can get you there.</p></div>
+        <div class="item"><h3 data-i18n="f_h">A good fit if</h3><ul>
+          <li data-i18n="fit1">Your app already has an audience, a paywall and first trials: then we work through the steps above.</li>
+          <li data-i18n="fit2">Your app has only just launched and does not have these yet: also possible, but the plan is different. We test the audience and the go-to-market approach, and the results show which direction to take and whether the app works for users.</li>
+          <li data-i18n="fit3">There is someone on your team who can take over the system once it is set up.</li>
+          <li data-i18n="fit4">You have a budget for my services.</li>
+          <li data-i18n="fit5">You have a budget for more traffic, to collect data on user behaviour faster.</li>
+        </ul></div>
+      </div>
+      <h3 style="margin-top:36px" data-i18n="nx_h">Next step</h3>
+      <p class="lead" style="margin-top:10px" data-i18n="nx_p">If you are interested, let's have a 20-30 minute call: I will look at your app and tell you which step you need. If you are looking for something else from a specialist like me, tell me which services you need. This is a pilot and I am just launching it, so I want to understand what solo founders and small indie teams look for at the start to build a marketing system: a base for further promotion and growth of the product.</p>
     </div>
   </section>
 
@@ -322,75 +365,6 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     </div>
   </section>
 
-  <section id="work">
-    <div class="wrap">
-      <p class="label" data-i18n="work_l">Experience</p>
-      <h2 data-i18n="work_h">Experience in brief</h2>
-      <p class="lead" style="margin-top:14px" data-i18n="work_p">Case studies with numbers will be added here as results come in.</p>
-      <div class="brief">
-        <div class="brief-row"><h3 data-i18n="e1h">8+ years on the agency side</h3><p data-i18n="e1p">IKEA, JTI, Playtika, International Swimming League and others: projects from brief to delivery, creative production, account management.</p></div>
-        <div class="brief-row"><h3 data-i18n="e2h">In-house marketing, beauty studios in 5 EU countries</h3><p data-i18n="e2p">Website built with a developer, paid campaigns on Google Ads, Meta and TikTok with a budget that grew to about $17,000 a month, lead tracking with sales, a marketplace launch in 3 countries.</p></div>
-        <div class="brief-row"><h3 data-i18n="e3h">Explorio app, co-founder</h3><p data-i18n="e3p">A map app built on data verified by people. Co-founded in the Imaguru Startup Hub accelerator, leading marketing and product strategy, and took it from idea to MVP. We stopped the project when the data showed that demand was too small to make it viable.</p></div>
-        <div class="brief-row"><h3 data-i18n="e5h">How I work</h3><p data-i18n="e5p">Open communication with the client, always in sync. I build processes from scratch and set up project rails, and I can assemble a team, so the project keeps moving along the rails.</p></div>
-        <div class="brief-row"><h3 data-i18n="e4h">Amly app, marketing strategy</h3><p data-i18n="e4p">Competitor analysis of onboarding, paywall and core product; the findings drove a visual and technical rework of onboarding and paywall. I built an organic acquisition strategy and designed a content production system on AI agents and services for social posts and creatives. I will publish the numbers once the updated version is live.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="people">
-    <div class="wrap">
-      <p class="label" data-i18n="rv_l">Recommendations</p>
-      <h2 data-i18n="rv_h">What people I worked with say</h2>
-      <div class="quotes">
-        <figure class="q"><blockquote>Daria is a highly responsible and results-driven project manager who consistently brings projects to completion and delivers maximum impact. She bases her decisions on data and works exceptionally well within a team.</blockquote><figcaption><b>Dmytro Demydov</b><span>Chief Marketing Officer at SMALL</span></figcaption></figure>
-        <figure class="q"><blockquote>Very experienced, professional and someone you can trust. Attentive to detail, sensitive to what the client needs.</blockquote><figcaption><b>Boris Afanasev</b><span>Art Director, Director of Photography</span></figcaption></figure>
-      </div>
-      <p class="cap2" data-i18n="rv_n">From recommendations on LinkedIn.</p>
-    </div>
-  </section>
-
-  <section id="start">
-    <div class="wrap">
-      <p class="label" data-i18n="off_l">Pilot</p>
-      <h2 data-i18n="off_h">Pilot: a marketing system for your app</h2>
-      <p class="lead" style="margin-top:14px" data-i18n="off_p">I build a system that you then run yourself: funnel teardown, growth channel plan, a weekly review of the numbers. This is a pilot: I am testing the system on the first apps, so prices are below market.</p>
-      <div class="offers four">
-        <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel plan</h3><p data-i18n="o2p">I build the plan from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first.</p><p class="get" data-i18n="o2g">You get a channel plan, hypotheses for tests, a test calendar and a content plan.</p><span class="price" data-i18n="o2c">490 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I set up a content system in your team and teach a specialist to run it: content production in your voice, informed by competitor analysis and trends, localization of the content into the languages you need, and automatic posting.</p><p class="get" data-i18n="o3g">You get a working system that automates the whole routine, and several cycles we run together.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. A month of running the channels</h3><p data-i18n="o4p">Content on schedule, small boosts for the best posts, a weekly numbers review and a channel review.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
-      </div>
-      <p class="note" data-i18n="off_pk">All steps as a package: 1,400 EUR* instead of 1,560. The whole pilot takes about 60 days, with steps partly running in parallel. Pilot prices are for the first 2-3 clients, and you can take a single step. Positioning, price and monetisation model stay with you: I offer hypotheses on them in the teardown, and you make the decisions.</p>
-      <p class="note" data-i18n="off_ue">On request: if you need unit economics, I will help you build them even without historical data, on benchmarks of your category. When real numbers appear, you replace the benchmarks with them.</p>
-      <p class="note" data-i18n="off_fn">* This is a pilot project, so rates will change later. The prices above apply during the pilot only.</p>
-      <div class="grid3 pilot-cols">
-        <div class="item"><h3 data-i18n="n_h">What I need from you</h3><ul>
-          <li data-i18n="n1">Access to the app and analytics.</li>
-          <li data-i18n="n2">A person on your team who owns this and takes over the system from me, so you can carry on without me.</li>
-          <li data-i18n="n3">Answers about your audience and current metrics, first of all the first signs of demand: are there users who pay or start a trial. If they are there, we work with them. If not yet, the pilot shows the first signals (conversion, trial cost, user feedback), but it does not give a final answer about product-market fit. That needs more data and time, and the decision stays with you.</li>
-          <li data-i18n="n4">A budget for my work and a small sum for boosting posts (the first 2-3 weeks of running go without ads).</li>
-          <li data-i18n="n5">Feedback after the pilot.</li>
-        </ul></div>
-        <div class="item"><h3 data-i18n="p_h">What I do not promise</h3><ul>
-          <li data-i18n="p1x">Appearing in AI-generated shortlists.</li>
-          <li data-i18n="p2x">Upvotes on Product Hunt.</li>
-          <li data-i18n="p3x">A specific number of App Store reviews.</li>
-          <li data-i18n="p4x">App downloads.</li>
-          <li data-i18n="p5x">Paid installs.</li>
-        </ul><p class="tail" data-i18n="p_t">I promise a plan that can get you there.</p></div>
-        <div class="item"><h3 data-i18n="f_h">A good fit if</h3><ul>
-          <li data-i18n="fit1">Your app already has an audience, a paywall and first trials: then we work through the steps above.</li>
-          <li data-i18n="fit2">Your app has only just launched and does not have these yet: also possible, but the plan is different. We test the audience and the go-to-market approach, and the results show which direction to take and whether the app works for users.</li>
-          <li data-i18n="fit3">There is someone on your team who can take over the system once it is set up.</li>
-          <li data-i18n="fit4">You have a budget for my services.</li>
-          <li data-i18n="fit5">You have a budget for more traffic, to collect data on user behaviour faster.</li>
-        </ul></div>
-      </div>
-      <h3 style="margin-top:36px" data-i18n="nx_h">Next step</h3>
-      <p class="lead" style="margin-top:10px" data-i18n="nx_p">If you are interested, let's have a 20-30 minute call: I will look at your app and tell you which step you need. If you are looking for something else from a specialist like me, tell me which services you need. This is a pilot and I am just launching it, so I want to understand what solo founders and small indie teams look for at the start to build a marketing system: a base for further promotion and growth of the product.</p>
-    </div>
-  </section>
-
   <section id="about">
     <div class="wrap about">
       <img class="portrait" src="photo.jpg" width="1000" height="946" alt="Darya in the mountains" loading="lazy">
@@ -403,6 +377,21 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
         <p data-i18n="ab_p5">Currently, in November 2026, I am in the BDI mentorship program together with Imaguru Startup Hub. My mentor is Andrew Tomin.</p>
         <p class="muted" data-i18n="ab_p3">I work in English and Russian.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <p class="label" data-i18n="work_l">Experience</p>
+      <h2 data-i18n="work_h">Experience in brief</h2>
+      <p class="lead" style="margin-top:14px" data-i18n="work_p">Case studies with numbers will be added here as results come in.</p>
+      <div class="brief">
+        <div class="brief-row"><h3 data-i18n="e1h">8+ years on the agency side</h3><p data-i18n="e1p">IKEA, JTI, Playtika, International Swimming League and others: projects from brief to delivery, creative production, account management.</p></div>
+        <div class="brief-row"><h3 data-i18n="e2h">In-house marketing, beauty studios in 5 EU countries</h3><p data-i18n="e2p">Website built with a developer, paid campaigns on Google Ads, Meta and TikTok with a budget that grew to about $17,000 a month, lead tracking with sales, a marketplace launch in 3 countries.</p></div>
+        <div class="brief-row"><h3 data-i18n="e3h">Explorio app, co-founder</h3><p data-i18n="e3p">A map app built on data verified by people. Co-founded in the Imaguru Startup Hub accelerator, leading marketing and product strategy, and took it from idea to MVP. We stopped the project when the data showed that demand was too small to make it viable.</p></div>
+        <div class="brief-row"><h3 data-i18n="e5h">How I work</h3><p data-i18n="e5p">Open communication with the client, always in sync. I build processes from scratch and set up project rails, and I can assemble a team, so the project keeps moving along the rails.</p></div>
+        <div class="brief-row"><h3 data-i18n="e4h">Amly app, marketing strategy</h3><p data-i18n="e4p">Competitor analysis of onboarding, paywall and core product; the findings drove a visual and technical rework of onboarding and paywall. I built an organic acquisition strategy and designed a content production system on AI agents and services for social posts and creatives. I will publish the numbers once the updated version is live.</p></div>
       </div>
     </div>
   </section>
@@ -426,6 +415,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   var T = {
     en: {},
     ru: {
+      brand: "Маркетинговые системы для инди B2C-приложений",
       nav_work: "Опыт", nav_start: "Пилот", nav_about: "Обо мне",
       kicker: "Дарья Васюра, Варшава",
       h1: "Строю систему маркетинга для инди B2C-приложений",
@@ -474,7 +464,6 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       e1h: "8+ лет в агентствах", e1p: "IKEA, JTI, Playtika, International Swimming League и другие: проекты от брифа до сдачи, креативное производство, ведение клиентов.",
       e2h: "Маркетинг внутри компании, студии красоты в 5 странах ЕС", e2p: "Сайт с разработчиком, платные кампании в Google Ads, Meta и TikTok с бюджетом, выросшим до около $17 000 в месяц, учёт лидов вместе с продажами, запуск на маркетплейсе в 3 странах.",
       e3h: "Приложение Explorio, сооснователь", e3p: "Карта на данных, проверенных людьми. Сооснователь в акселераторе Imaguru Startup Hub, отвечала за маркетинг и продуктовую стратегию и довела приложение от идеи до MVP. Мы остановили проект, когда данные показали, что спрос слишком мал, чтобы проект был жизнеспособным.",
-      rv_l: "Рекомендации", rv_h: "Что говорят те, с кем я работала", rv_n: "Из рекомендаций в LinkedIn.",
       e5h: "Как я работаю", e5p: "Открытая коммуникация с клиентом, всегда на синхроне. Я выстраиваю процессы с нуля и ставлю проектные рельсы, могу собрать команду, и дальше проект движется по проложенным рельсам.",
       e4h: "Приложение Amly, маркетинговая стратегия", e4p: "Анализ онбординга, пейволла и ядра продукта у конкурентов; выводы легли в основу визуальной и технической переработки онбординга и пейволла. Выстроила стратегию органического привлечения и спроектировала систему производства контента на ИИ-агентах и сервисах для постов в соцсетях и креативов. Цифры опубликую, когда обновлённая версия выйдет.",
       work_l: "Опыт", work_h: "Опыт коротко",
