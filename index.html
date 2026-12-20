@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Building the marketing system for indie B2C apps: onboarding, paywall and launch teardowns by Darya Vasiura.">
+<meta name="description" content="An AI-powered growth engine for indie apps: agents do the routine, a human decides. Onboarding and paywall teardown, channel plan, content engine and a launch month by Darya Vasiura.">
 <title>Darya Vasiura</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -191,6 +191,11 @@ nav a.link:hover { color: var(--ink); background: var(--tint); }
 .item li + li { margin-top: 8px; }
 .item .tail { margin-top: 12px; color: var(--ink); }
 
+.offer .decide { font-size: 14px; font-weight: 600; color: var(--tint-ink); background: var(--tint); border-radius: 12px; padding: 8px 12px; }
+.stat { display: grid; gap: 2px; margin-top: 14px; }
+.stat b { font-family: var(--font-display); font-weight: 600; font-size: 1.9rem; line-height: 1.1; color: var(--accent); }
+.stat span { color: var(--muted); font-size: 15px; }
+
 /* About + contact */
 .about { display: flow-root; }
 .portrait { float: left; width: min(42%, 380px); height: auto; margin: 4px clamp(20px, 4vw, 48px) 14px 0; border-radius: var(--r-lg); border: 1px solid var(--edge); }
@@ -230,7 +235,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#" data-scroll="top" data-i18n="brand">Marketing systems for indie B2C apps</a>
+    <a class="brand" href="#" data-scroll="top" data-i18n="brand">AI-powered growth engine for indie apps</a>
     <nav aria-label="Sections">
       <a class="link" href="#start" data-scroll="start" data-i18n="nav_start">How it works</a>
       <a class="link" href="#about" data-scroll="about" data-i18n="nav_about">About</a>
@@ -247,8 +252,8 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1 data-i18n="h1" style="margin-top:0">Building the marketing system for indie B2C apps</h1>
-        <p class="sub" data-i18n="sub">I compare your onboarding and paywall with competitors, build a growth channel plan, and set up a system your team then runs itself.</p>
+        <h1 data-i18n="h1" style="margin-top:0">AI-powered growth engine for indie apps</h1>
+        <p class="sub" data-i18n="sub">Agents do the routine, a human decides. I compare your onboarding and paywall with competitors, build a growth channel plan, and set up a content engine your team then runs itself.</p>
         <p class="who" data-i18n="who">For solo founders and small teams building consumer subscription apps.</p>
         <div class="actions">
           <a class="btn primary" href="https://www.linkedin.com/in/darya-vasiura-478671194/" target="_blank" rel="noopener" data-i18n="cta1">Send me your product</a>
@@ -264,19 +269,68 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     </div>
   </section>
 
+  <section id="hard">
+    <div class="wrap">
+      <p class="label" data-i18n="hd_l">Why growth is hard</p>
+      <h2 data-i18n="hd_h">Building an app is now the easy part. The hard part is growth.</h2>
+      <div class="grid3">
+        <div class="item"><h3 data-i18n="hd1h">1. Build</h3><p data-i18n="hd1p">With LLMs, an idea becomes an app in days.</p></div>
+        <div class="item"><h3 data-i18n="hd2h">2. Get found</h3><p data-i18n="hd2p">But nobody knows your app exists yet.</p></div>
+        <div class="item"><h3 data-i18n="hd3h">3. Come back</h3><p data-i18n="hd3p">And awareness without a return habit does not last.</p></div>
+      </div>
+      <p class="note" data-i18n="hd_n">A lot of builders do not have a system for it.</p>
+    </div>
+  </section>
+
   <section id="start">
     <div class="wrap">
       <p class="label" data-i18n="off_l">How it works</p>
       <h2 data-i18n="off_h">A marketing system for your app</h2>
       <p class="lead" style="margin-top:14px" data-i18n="off_p">I build a system that you then run yourself: funnel teardown, growth channel plan, a weekly review of the numbers. This is a pilot: I am testing the system on the first apps, so prices are below market.</p>
       <div class="offers four">
-        <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel plan</h3><p data-i18n="o2p">I build the plan from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first (building unit economics, if needed).</p><p class="get" data-i18n="o2g">You get a channel plan, hypotheses for tests, a test calendar, a content plan and, if needed, unit economics.</p><span class="price" data-i18n="o2c">490 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. System setup</h3><p data-i18n="o3p">I set up a content production system in your team and teach a specialist to run it: content production in your tone of voice, informed by competitor analysis and trends, localization of the content into the languages you need, and automatic posting.</p><p class="get" data-i18n="o3g">You get a working system that automates the whole routine, and several cycles we run together.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
-        <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. A month of running the channels</h3><p data-i18n="o4p">Content on schedule, small boosts for the best posts, a weekly numbers review and a channel review.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o1w">About 1 week</span><h3 data-i18n="o1h">1. Funnel teardown</h3><p data-i18n="o1p">I compare your onboarding and paywall with competitors, benchmarks and user reviews.</p><p class="get" data-i18n="o1g">You get a report with screenshots, a list of problems and possible improvements, suggested changes based on the competitor analysis, and paywall options as hypotheses to test.</p><p class="decide" data-i18n="d1">Human decision: I review the findings.</p><span class="price" data-i18n="o1c">390 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o2w">2 weeks</span><h3 data-i18n="o2h">2. Growth channel plan</h3><p data-i18n="o2p">I build the plan from the teardown findings: where your audience is, which channels bring people to the store, which are indexed by search and AI, where to start and what to test first (building unit economics, if needed).</p><p class="get" data-i18n="o2g">You get a channel plan, hypotheses for tests, a test calendar, a content plan and, if needed, unit economics.</p><p class="decide" data-i18n="d2">Human decision: I pick channels and tests.</p><span class="price" data-i18n="o2c">490 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o3w">1-2 weeks</span><h3 data-i18n="o3h">3. Content engine setup</h3><p data-i18n="o3p">I set up analytics and accounts, tune my Content Factory to your product and teach a specialist on your team to run it: content production in your tone of voice, informed by competitor analysis and trends, localization of the content into the languages you need, and automatic posting.</p><p class="get" data-i18n="o3g">You get a working system that automates the whole routine, and several cycles we run together.</p><p class="decide" data-i18n="d3">Human decision: I approve the stages of content production.</p><span class="price" data-i18n="o3c">190 EUR*</span></div>
+        <div class="offer"><span class="when" data-i18n="o4w">1 month</span><h3 data-i18n="o4h">4. Launch month</h3><p data-i18n="o4p">Content on schedule, tests, small boosts for the best posts, a weekly numbers review and a channel review, then a handover to your team.</p><p class="get" data-i18n="o4g">You get data and decisions on channels. After that you run it yourself, and you can come to me for advice.</p><p class="decide" data-i18n="d4">Human decision: I decide what to keep.</p><span class="price" data-i18n="o4c">490 EUR*</span></div>
       </div>
       <p class="note" data-i18n="off_pk">All steps as a package: 1,400 EUR* instead of 1,560. The whole pilot takes about 60 days, with steps partly running in parallel. Pilot prices are for the first 2-3 clients, and you can take a single step. Positioning, price and monetisation model stay with you: I offer hypotheses on them in the teardown, and you make the decisions.</p>
       <p class="note" data-i18n="off_fn">* The product is at the pilot stage, so rates are below market.</p>
+    </div>
+  </section>
+
+  <section id="factory">
+    <div class="wrap">
+      <p class="label" data-i18n="fc_l">Content Factory</p>
+      <h2 data-i18n="fc_h">One cycle from idea to results</h2>
+      <p class="lead" style="margin-top:14px" data-i18n="fc_p">Agents do the work. A human approves ideas, spending and publishing.</p>
+      <div class="grid3">
+        <div class="item"><h3 data-i18n="fc1h">1. Think</h3><ul><li data-i18n="fc1a">Research</li><li data-i18n="fc1b">Ideas</li><li data-i18n="fc1c">Script</li></ul></div>
+        <div class="item"><h3 data-i18n="fc2h">2. Make</h3><ul><li data-i18n="fc2a">Visuals</li><li data-i18n="fc2b">Voice and music</li><li data-i18n="fc2c">Assembly and quality check</li></ul></div>
+        <div class="item"><h3 data-i18n="fc3h">3. Publish and learn</h3><ul><li data-i18n="fc3a">Publishing</li><li data-i18n="fc3b">Weekly analytics</li></ul><p class="tail" data-i18n="fc3c">Results become rules for the next cycle.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pilot">
+    <div class="wrap">
+      <p class="label" data-i18n="pl_l">Pilot lab</p>
+      <h2 data-i18n="pl_h">Amly: one month, zero budget, a clear answer</h2>
+      <p class="lead" style="margin-top:14px" data-i18n="pl_p">This is what a growth engine shows for a month. Amly is the app where I test the system.</p>
+      <div class="grid3">
+        <div class="item"><h3 data-i18n="pl1h">Conversion rates</h3>
+          <div class="stat"><b>1.5%</b><span data-i18n="pl1a">Social media views → App Store page visit</span></div>
+          <div class="stat"><b>16.3%</b><span data-i18n="pl1b">App Store page visit → install</span></div>
+          <div class="stat"><b>0.24%</b><span data-i18n="pl1c">Social media views → install</span></div>
+        </div>
+        <div class="item"><h3 data-i18n="pl2h">Signals</h3><p data-i18n="pl2p">People do not go further. Feedback: not enough value to pay for.</p></div>
+        <div class="item"><h3 data-i18n="pl3h">What is next</h3><p data-i18n="pl3p">Vision boards get made, and then what? Exploring a pivot to productivity: a daily track for reaching goals.</p></div>
+      </div>
+      <h3 class="grp" data-i18n="nx_h">What is next in 2027</h3>
+      <div class="grid3">
+        <div class="item"><h3 data-i18n="nx1h">Pilot</h3><p data-i18n="nx1p">Working with the first 2-3 app teams at pilot prices.</p></div>
+        <div class="item"><h3 data-i18n="nx2h">Practice</h3><p data-i18n="nx2p">The system is running on Amly, an app with zero budget.</p></div>
+        <div class="item"><h3 data-i18n="nx3h">Together</h3><p data-i18n="nx3p">Looking for builders who want to be found.</p></div>
+      </div>
     </div>
   </section>
 
@@ -366,7 +420,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   <section id="contact" style="padding-top:0">
     <div class="wrap">
       <div class="contact">
-        <h2 data-i18n="ct_h">If you are interested, write to me and we will talk about which step fits your product.</h2>
+        <h2 data-i18n="ct_h">Questions, ideas, or want your app to be found? Write to me and we will talk about which step fits your product.</h2>
         <a class="btn" href="https://www.linkedin.com/in/darya-vasiura-478671194/" target="_blank" rel="noopener" data-i18n="ct_b">Message me on LinkedIn</a>
       </div>
     </div>
@@ -382,10 +436,10 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   var T = {
     en: {},
     ru: {
-      brand: "Маркетинговые системы для инди B2C-приложений",
+      brand: "Движок роста на ИИ для инди-приложений",
       nav_start: "Как это работает", nav_about: "Обо мне",
-      h1: "Строю систему маркетинга для инди B2C-приложений",
-      sub: "Сравниваю ваш онбординг и пейвол с конкурентами, собираю план каналов роста и настраиваю систему, которую ваша команда дальше ведёт сама.",
+      h1: "Движок роста на ИИ для инди-приложений",
+      sub: "Агенты делают рутину, решает человек. Сравниваю ваш онбординг и пейвол с конкурентами, собираю план каналов роста и настраиваю контент-движок, который ваша команда дальше ведёт сама.",
       who: "Для соло-основателей и небольших команд, которые делают B2C-приложения с подпиской.",
       cta1: "Показать продукт", cta2: "Как это работает",
       f1: "Конкуренты", f2: "Аудитория и каналы", f3: "Гипотезы и тесты", f4: "Контент-план", f5: "Производство контента", f6: "Анализ данных",
@@ -423,12 +477,12 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       o2p: "Собираю план по итогам разбора: где ваша аудитория, какие каналы приводят людей в стор, какие находят через поиск и ИИ, с чего начать и что проверять в первую очередь (построение юнит-экономики, при необходимости).",
       o2g: "Вы получаете план каналов, гипотезы для тестов, календарь тестов, контент-план и, при необходимости, юнит-экономику.",
       o2c: "490 EUR*",
-      o3w: "1-2 недели", o3h: "3. Настройка системы",
-      o3p: "Настраиваю у вас в команде систему производства контента и учу специалиста её вести: производство контента в вашем tone of voice с учётом анализа конкурентов и трендов, адаптация контента под нужные языки и автопостинг.",
+      o3w: "1-2 недели", o3h: "3. Настройка контент-движка",
+      o3p: "Настраиваю аналитику и аккаунты, подстраиваю мою Content Factory под ваш продукт и учу специалиста в вашей команде её вести: производство контента в вашем tone of voice с учётом анализа конкурентов и трендов, адаптация контента под нужные языки и автопостинг.",
       o3g: "Вы получаете рабочую систему, которая берёт на себя всю рутину, и несколько циклов, которые мы проходим вместе.",
       o3c: "190 EUR*",
-      o4w: "1 месяц", o4h: "4. Месяц ведения",
-      o4p: "Контент по плану, небольшие бусты лучших постов, еженедельный разбор цифр, пересмотр каналов.",
+      o4w: "1 месяц", o4h: "4. Месяц запуска",
+      o4p: "Контент по плану, тесты, небольшие бусты лучших постов, еженедельный разбор цифр и пересмотр каналов, затем передача вашей команде.",
       o4g: "Вы получаете данные и решения по каналам. Дальше вы ведёте всё сами, а ко мне можно обращаться за консультацией.",
       o4c: "490 EUR*",
       off_pk: "Все шаги пакетом: 1 400 EUR* вместо 1 560. Весь пилот занимает около 60 дней, шаги частично идут параллельно. Цена пилота действует для первых 2-3 клиентов, можно взять один шаг. Позиционирование, цена и модель монетизации остаются за вами: в разборе воронки я предлагаю гипотезы по ним, но решения принимаете вы.",
@@ -453,8 +507,29 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
       ab_p2: "Я люблю цифры и простые слова, и скажу прямо, если что-то не работает.",
       ab_p4: "Люблю настраивать рабочие процессы. Делаю их чистыми и прозрачными, открыто общаюсь с клиентом и всегда на связи, чтобы получить лучший результат.",
       ab_p3: "Рабочие языки: английский и русский.",
-      ct_h: "Если вам интересно, напишите мне, и обсудим, какой шаг подойдёт вашему продукту.",
-      ct_b: "Написать мне в LinkedIn", ct_c: "Скопировать ссылку"
+      ct_h: "Вопросы, идеи или хотите, чтобы ваше приложение нашли? Напишите мне, и обсудим, какой шаг подойдёт вашему продукту.",
+      ct_b: "Написать мне в LinkedIn", ct_c: "Скопировать ссылку",
+      hd_l: "Почему рост даётся тяжело", hd_h: "Сделать приложение теперь проще всего. Сложно вырастить его.",
+      hd1h: "1. Сделать", hd1p: "С LLM идея становится приложением за несколько дней.",
+      hd2h: "2. Быть найденным", hd2p: "Но о вашем приложении пока никто не знает.",
+      hd3h: "3. Вернуть пользователя", hd3p: "А узнаваемость без привычки возвращаться не держится.",
+      hd_n: "У многих разработчиков нет для этого системы.",
+      d1: "Решает человек: я проверяю выводы.", d2: "Решает человек: я выбираю каналы и тесты.",
+      d3: "Решает человек: я утверждаю этапы производства контента.", d4: "Решает человек: я решаю, что оставить.",
+      fc_l: "Content Factory", fc_h: "Один цикл: от идеи до результата",
+      fc_p: "Работу делают агенты. Человек утверждает идеи, расходы и публикации.",
+      fc1h: "1. Думаем", fc1a: "Исследование", fc1b: "Идеи", fc1c: "Сценарий",
+      fc2h: "2. Делаем", fc2a: "Визуалы", fc2b: "Голос и музыка", fc2c: "Сборка и проверка качества",
+      fc3h: "3. Публикуем и учимся", fc3a: "Публикации", fc3b: "Еженедельная аналитика", fc3c: "Результаты становятся правилами для следующего цикла.",
+      pl_l: "Пилотная лаборатория", pl_h: "Amly: месяц, нулевой бюджет, чёткий ответ",
+      pl_p: "Вот что движок роста показывает за месяц. Amly это приложение, на котором я обкатываю систему.",
+      pl1h: "Конверсии", pl1a: "Просмотры в соцсетях → визит на страницу в App Store", pl1b: "Визит на страницу в App Store → установка", pl1c: "Просмотры в соцсетях → установка",
+      pl2h: "Сигналы", pl2p: "Люди не идут дальше. Отзывы: ценности недостаточно, чтобы платить.",
+      pl3h: "Что дальше", pl3p: "Доски визуализации создаются, и что дальше? Рассматривается разворот в продуктивность: ежедневный трек к достижению целей.",
+      nx_h: "Что дальше, в 2027",
+      nx1h: "Пилот", nx1p: "Работаю с первыми 2-3 командами приложений по пилотным ценам.",
+      nx2h: "Практика", nx2p: "Система работает на Amly, приложении с нулевым бюджетом.",
+      nx3h: "Вместе", nx3p: "Ищу разработчиков, которые хотят, чтобы их нашли."
     }
   };
 
